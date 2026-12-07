@@ -1,10 +1,17 @@
 {
-  "binarize_threshold_sigma_plus": 3.0,
-  "binarize_threshold_sigma_minus": -2.0,
-  "top_power": 0,
-  "f01_height_min": 14.9,
-  "f01_moment_thresholds": [0.1, 1750.0, 3600.0, 5000.0, 15000.0],
-  "f12_distance_min": 0.125,
-  "f12_distance_max": 0.5,
-  "f12_height_min": 14.9
+  "qubit_response": {
+    "binarize_threshold_sigma_plus": 2.0,
+    "binarize_threshold_sigma_minus": -2.0,
+    "top_power": 0,
+    "f01_height_min": 14.9,
+    "f01_moment_thresholds": [0.1, 1750.0, 3600.0, 5000.0, 15000.0],
+    "f12_distance_min": 0.125,
+    "f12_distance_max": 0.5,
+    "f12_height_min": 14.9
+  },
+  "estimate_binarize_threshold": {
+    "sweep_min": 1.5,
+    "sweep_max": 3.0,
+    "resolution": 31
+  }
 }
